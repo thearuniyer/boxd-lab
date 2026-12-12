@@ -1,0 +1,74 @@
+film_id,title,year,genres,directors,cast,keywords,language
+1,The Godfather,1972,Crime|Drama,Francis Ford Coppola,Marlon Brando|Al Pacino,,en
+2,The Godfather Part II,1974,Crime|Drama,Francis Ford Coppola,Al Pacino|Robert De Niro,,en
+3,Goodfellas,1990,Crime|Drama,Martin Scorsese,Ray Liotta|Robert De Niro,,en
+4,Taxi Driver,1976,Crime|Drama,Martin Scorsese,Robert De Niro|Jodie Foster,,en
+5,Pulp Fiction,1994,Crime|Thriller,Quentin Tarantino,John Travolta|Samuel L. Jackson,,en
+6,Reservoir Dogs,1992,Crime|Thriller,Quentin Tarantino,Harvey Keitel|Tim Roth,,en
+7,Heat,1995,Crime|Thriller,Michael Mann,Al Pacino|Robert De Niro,,en
+8,The Dark Knight,2008,Action|Crime|Drama,Christopher Nolan,Christian Bale|Heath Ledger,,en
+9,Inception,2010,Action|Sci-Fi|Thriller,Christopher Nolan,Leonardo DiCaprio|Joseph Gordon-Levitt,,en
+10,Interstellar,2014,Adventure|Drama|Sci-Fi,Christopher Nolan,Matthew McConaughey|Anne Hathaway,,en
+11,Memento,2000,Mystery|Thriller,Christopher Nolan,Guy Pearce|Carrie-Anne Moss,,en
+12,The Prestige,2006,Drama|Mystery|Sci-Fi,Christopher Nolan,Christian Bale|Hugh Jackman,,en
+13,Blade Runner,1982,Sci-Fi|Thriller,Ridley Scott,Harrison Ford|Rutger Hauer,,en
+14,Blade Runner 2049,2017,Sci-Fi|Drama,Denis Villeneuve,Ryan Gosling|Harrison Ford,,en
+15,Arrival,2016,Drama|Sci-Fi,Denis Villeneuve,Amy Adams|Jeremy Renner,,en
+16,Dune,2021,Adventure|Sci-Fi,Denis Villeneuve,Timothée Chalamet|Rebecca Ferguson,,en
+17,Prisoners,2013,Crime|Drama|Thriller,Denis Villeneuve,Hugh Jackman|Jake Gyllenhaal,,en
+18,Sicario,2015,Action|Crime|Thriller,Denis Villeneuve,Emily Blunt|Benicio del Toro,,en
+19,2001: A Space Odyssey,1968,Adventure|Sci-Fi,Stanley Kubrick,Keir Dullea|Gary Lockwood,,en
+20,The Shining,1980,Horror|Thriller,Stanley Kubrick,Jack Nicholson|Shelley Duvall,,en
+21,A Clockwork Orange,1971,Crime|Sci-Fi,Stanley Kubrick,Malcolm McDowell|Patrick Magee,,en
+22,Alien,1979,Horror|Sci-Fi,Ridley Scott,Sigourney Weaver|Tom Skerritt,,en
+23,Aliens,1986,Action|Sci-Fi,James Cameron,Sigourney Weaver|Michael Biehn,,en
+24,The Terminator,1984,Action|Sci-Fi,James Cameron,Arnold Schwarzenegger|Linda Hamilton,,en
+25,Titanic,1997,Drama|Romance,James Cameron,Leonardo DiCaprio|Kate Winslet,,en
+26,Spirited Away,2001,Animation|Fantasy|Family,Hayao Miyazaki,Rumi Hiiragi|Miyu Irino,,ja
+27,My Neighbor Totoro,1988,Animation|Fantasy|Family,Hayao Miyazaki,Noriko Hidaka|Chika Sakamoto,,ja
+28,Princess Mononoke,1997,Animation|Fantasy|Adventure,Hayao Miyazaki,Yoji Matsuda|Yuriko Ishida,,ja
+29,Howl's Moving Castle,2004,Animation|Fantasy|Romance,Hayao Miyazaki,Chieko Baisho|Takuya Kimura,,ja
+30,Parasite,2019,Comedy|Thriller|Drama,Bong Joon-ho,Song Kang-ho|Lee Sun-kyun,,ko
+31,Memories of Murder,2003,Crime|Drama|Thriller,Bong Joon-ho,Song Kang-ho|Kim Sang-kyung,,ko
+32,Oldboy,2003,Mystery|Thriller|Action,Park Chan-wook,Choi Min-sik|Yoo Ji-tae,,ko
+33,The Handmaiden,2016,Drama|Romance|Thriller,Park Chan-wook,Kim Min-hee|Kim Tae-ri,,ko
+34,Seven Samurai,1954,Action|Adventure|Drama,Akira Kurosawa,Toshiro Mifune|Takashi Shimura,,ja
+35,Rashomon,1950,Crime|Drama|Mystery,Akira Kurosawa,Toshiro Mifune|Machiko Kyo,,ja
+36,Ikiru,1952,Drama,Akira Kurosawa,Takashi Shimura|Nobuo Kaneko,,ja
+37,Lost in Translation,2003,Drama|Romance,Sofia Coppola,Bill Murray|Scarlett Johansson,,en
+38,The Virgin Suicides,1999,Drama|Romance,Sofia Coppola,Kirsten Dunst|James Woods,,en
+39,Eternal Sunshine of the Spotless Mind,2004,Drama|Romance|Sci-Fi,Michel Gondry,Jim Carrey|Kate Winslet,,en
+40,Her,2013,Drama|Romance|Sci-Fi,Spike Jonze,Joaquin Phoenix|Scarlett Johansson,,en
+41,Being John Malkovich,1999,Comedy|Fantasy,Spike Jonze,John Cusack|Cameron Diaz,,en
+42,Lady Bird,2017,Comedy|Drama,Greta Gerwig,Saoirse Ronan|Laurie Metcalf,,en
+43,Little Women,2019,Drama|Romance,Greta Gerwig,Saoirse Ronan|Emma Watson,,en
+44,Frances Ha,2012,Comedy|Drama,Noah Baumbach,Greta Gerwig|Mickey Sumner,,en
+45,Marriage Story,2019,Comedy|Drama|Romance,Noah Baumbach,Adam Driver|Scarlett Johansson,,en
+46,The Grand Budapest Hotel,2014,Comedy|Adventure|Crime,Wes Anderson,Ralph Fiennes|Tony Revolori,,en
+47,Moonrise Kingdom,2012,Comedy|Drama|Romance,Wes Anderson,Jared Gilman|Kara Hayward,,en
+48,The Royal Tenenbaums,2001,Comedy|Drama,Wes Anderson,Gene Hackman|Anjelica Huston,,en
+49,Fargo,1996,Crime|Drama|Thriller,Joel Coen,Frances McDormand|William H. Macy,,en
+50,No Country for Old Men,2007,Crime|Drama|Thriller,Joel Coen,Tommy Lee Jones|Javier Bardem,,en
+51,The Big Lebowski,1998,Comedy|Crime,Joel Coen,Jeff Bridges|John Goodman,,en
+52,Psycho,1960,Horror|Thriller,Alfred Hitchcock,Anthony Perkins|Janet Leigh,,en
+53,Vertigo,1958,Mystery|Romance|Thriller,Alfred Hitchcock,James Stewart|Kim Novak,,en
+54,Rear Window,1954,Mystery|Thriller,Alfred Hitchcock,James Stewart|Grace Kelly,,en
+55,Get Out,2017,Horror|Mystery|Thriller,Jordan Peele,Daniel Kaluuya|Allison Williams,,en
+56,Hereditary,2018,Horror|Mystery|Drama,Ari Aster,Toni Collette|Alex Wolff,,en
+57,Midsommar,2019,Horror|Drama|Mystery,Ari Aster,Florence Pugh|Jack Reynor,,en
+58,The Witch,2015,Horror|Mystery,Robert Eggers,Anya Taylor-Joy|Ralph Ineson,,en
+59,Mad Max: Fury Road,2015,Action|Adventure|Sci-Fi,George Miller,Tom Hardy|Charlize Theron,,en
+60,Die Hard,1988,Action|Thriller,John McTiernan,Bruce Willis|Alan Rickman,,en
+61,The Matrix,1999,Action|Sci-Fi,Lana Wachowski|Lilly Wachowski,Keanu Reeves|Laurence Fishburne,,en
+62,Amélie,2001,Comedy|Romance,Jean-Pierre Jeunet,Audrey Tautou|Mathieu Kassovitz,,fr
+63,Pan's Labyrinth,2006,Fantasy|Drama|War,Guillermo del Toro,Ivana Baquero|Sergi López,,es
+64,The Shape of Water,2017,Drama|Fantasy|Romance,Guillermo del Toro,Sally Hawkins|Michael Shannon,,en
+65,Whiplash,2014,Drama|Music,Damien Chazelle,Miles Teller|J.K. Simmons,,en
+66,La La Land,2016,Comedy|Drama|Music|Romance,Damien Chazelle,Ryan Gosling|Emma Stone,,en
+67,Before Sunrise,1995,Drama|Romance,Richard Linklater,Ethan Hawke|Julie Delpy,,en
+68,Boyhood,2014,Drama,Richard Linklater,Ellar Coltrane|Patricia Arquette,,en
+69,Dazed and Confused,1993,Comedy|Drama,Richard Linklater,Jason London|Wiley Wiggins,,en
+70,Toy Story,1995,Animation|Family|Comedy,John Lasseter,Tom Hanks|Tim Allen,,en
+71,Up,2009,Animation|Family|Adventure,Pete Docter,Ed Asner|Jordan Nagai,,en
+72,Inside Out,2015,Animation|Family|Comedy,Pete Docter,Amy Poehler|Phyllis Smith,,en
+73,WALL·E,2008,Animation|Family|Sci-Fi,Andrew Stanton,Ben Burtt|Elissa Knight,,en
